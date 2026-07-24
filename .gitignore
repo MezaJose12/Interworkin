@@ -1,0 +1,17 @@
+# GitHub Actions self-hosted runner
+actions-runner/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+
+# Ansible
+*.retry
+backup/
+backups/
+
+# Python
+.venv/
+__pycache__/

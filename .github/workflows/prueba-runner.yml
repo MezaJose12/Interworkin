@@ -1,0 +1,29 @@
+---
+name: Probar servidor self-hosted
+
+on:
+  workflow_dispatch:
+
+jobs:
+  prueba:
+    name: Verificar runner
+    runs-on:
+      - self-hosted
+      - linux
+      - x64
+      - eve-lab
+
+    steps:
+      - name: Mostrar informacion del servidor
+        run: |
+          echo "Runner conectado correctamente"
+          hostname
+          whoami
+          pwd
+
+      - name: Verificar herramientas
+        run: |
+          git --version
+          python3 --version
+          ansible --version
+          terraform version
